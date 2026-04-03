@@ -1,0 +1,29 @@
+*.exe
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exp
+*.idb
+*.ilk
+*.pdb
+
+# Common build directories
+build/
+dist/
+bin/
+
+# Local editor/IDE settings
+.vscode/c_cpp_properties.json
+.vscode/settings.json
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
