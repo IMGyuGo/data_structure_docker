@@ -27,3 +27,9 @@ bin/
 # OS-generated files
 .DS_Store
 Thumbs.db
+
+# Extensionless local binaries (Linked List practice)
+Data-Structures/01_Linked_List/Q*_A_LL
+Data-Structures/02_Stack_and_Queue/Q*_C_SQ
+Data-Structures/03_Binary_Tree/Q*_E_BT
+Data-Structures/04_Binary_Search_Tree/Q*_F_BST
